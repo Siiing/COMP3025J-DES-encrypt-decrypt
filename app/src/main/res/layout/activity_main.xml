@@ -1,0 +1,62 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp">
+
+    <!-- author-->
+    <LinearLayout
+        android:id="@+id/authorInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true">
+
+        <TextView
+            android:id="@+id/tvAuthor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Author: Siying Li"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/ucdnumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ucd:22207236"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/bjutnumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="bjut:22372130"
+            android:textSize="18sp"
+            android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+
+    <!-- encrypt & decrypt -->
+    <LinearLayout
+        android:id="@+id/mainButtons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true">
+
+        <Button
+            android:id="@+id/btnEncrypt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Encrypt"
+            android:textSize="26sp"/>
+
+        <Button
+            android:id="@+id/btnDecrypt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Decrypt"
+            android:layout_marginTop="26dp"
+            android:textSize="26sp"/>
+    </LinearLayout>
+</RelativeLayout>

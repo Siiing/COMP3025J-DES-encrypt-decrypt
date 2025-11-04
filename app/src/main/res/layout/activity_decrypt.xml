@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:orientation="vertical"
+        android:layout_height="wrap_content">
+
+        <!--choose cipher file-->
+        <Button
+            android:layout_marginTop="120dp"
+            android:id="@+id/btnPickFileD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pick ciphertext file"
+            android:textSize="26sp"/>
+        <TextView
+            android:id="@+id/tvPickedD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No file picked"
+            android:layout_marginTop="10dp"
+            android:textSize="20sp"/>
+
+        <!--input cipher-->
+        <EditText
+            android:id="@+id/etCipher"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Or paste Base64 ciphertext here"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+
+        <!--input key-->
+        <EditText
+            android:id="@+id/etKeyD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Key"
+            android:inputType="textPassword"/>
+
+        <!--decrypt button-->
+        <Button
+            android:id="@+id/btnDoDecrypt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Decrypt"
+            android:textSize="26sp"/>
+
+        <!--text-->
+        <TextView
+            android:id="@+id/tvOutputD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Plaintext will appear here..."
+            android:paddingTop="8dp"
+            android:background="@android:color/darker_gray"
+            android:clickable="true"
+            android:focusable="true"
+            android:textIsSelectable="true"
+            android:padding="8dp"
+            android:layout_marginTop="20dp"
+            android:textSize="20sp"/>
+
+    </LinearLayout>
+</ScrollView>
