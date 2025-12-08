@@ -14,6 +14,7 @@ public class MainActivity extends AppCompatActivity {
 
         Button btnEncrypt = findViewById(R.id.btnEncrypt);
         Button btnDecrypt = findViewById(R.id.btnDecrypt);
+        Button btnPerformance = findViewById(R.id.btnPerformance);
 
         btnEncrypt.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, EncryptActivity.class);
@@ -22,6 +23,11 @@ public class MainActivity extends AppCompatActivity {
 
         btnDecrypt.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, DecryptActivity.class);
+            startActivity(intent);
+        });
+
+        btnPerformance.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this, PerformanceActivity.class);
             startActivity(intent);
         });
     }

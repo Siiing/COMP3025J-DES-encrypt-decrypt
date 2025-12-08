@@ -58,5 +58,14 @@
             android:text="Decrypt"
             android:layout_marginTop="26dp"
             android:textSize="26sp"/>
+
+        <Button
+            android:id="@+id/btnPerformance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Performance Test \n(DES vs AES)"
+            android:layout_marginTop="26dp"
+            android:textSize="26sp"
+            android:backgroundTint="#E9D699DE"/>
     </LinearLayout>
 </RelativeLayout>
