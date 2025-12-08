@@ -1,7 +1,7 @@
-#Encryption/Decryption Android App#
+#Encryption/Decryption Android App
 An Android application for encrypting and decrypting text using DES and AES encryption algorithms, with performance testing capabilities.
 
-##Features##
+##Features
 - Text Encryption: Input plain text and encrypt it to ciphertext
 
 - Text Decryption: Input ciphertext and decrypt it back to plain text
@@ -12,12 +12,12 @@ An Android application for encrypting and decrypting text using DES and AES encr
 
 - Algorithm Performance Comparison: Compare encryption/decryption performance between DES and AES algorithms
 
-##Technical Details##
+##Technical Details
 - Language: Java
 
 - Platform: Android
 
-##Encryption Algorithms:##
+##Encryption Algorithms:
 
 - DES (Data Encryption Standard)
 
@@ -25,10 +25,10 @@ An Android application for encrypting and decrypting text using DES and AES encr
 
 - Cipher Mode: ECB with PKCS5 padding
 
-##Performance Testing Features##
+##Performance Testing Features
 - The app includes comprehensive performance testing capabilities:
 
-##Test Parameters##
+##Test Parameters
 - Data Size Options: 1KB, 10KB, 100KB, 500KB, 1MB, 5MB
 
 - Iteration Count: Customizable number of test repetitions
@@ -37,7 +37,7 @@ An Android application for encrypting and decrypting text using DES and AES encr
 
 - Operation Type: Encryption, Decryption, or both
 
-##Performance Metrics##
+##Performance Metrics
 - Total execution time (nanoseconds)
 
 - Average time per iteration
